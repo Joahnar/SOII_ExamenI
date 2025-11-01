@@ -1,0 +1,285 @@
+﻿<Window x:Class="SOII_ExamenI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SOII_ExamenI"
+        mc:Ignorable="d"
+        Title="ExamenI" Height="750" Width="900">
+    <Grid>
+
+        <Grid Margin="10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="450"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="60"/>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="50"/>
+                <RowDefinition Height="50"/>
+            </Grid.RowDefinitions>
+            
+            <!--Columna del lado izquierdo Inicio-->
+            <TextBlock Text="Fecha: Sabado, 1 de Nomviembre de 2025"
+                       FontSize="14"
+                       HorizontalAlignment="Center"
+                       Grid.Row="0"/>
+
+            <!--block para crear una linea de texto y la caja para ingresar el dato-->
+            <TextBlock Text="Cliente: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="1"/>
+            <TextBox Grid.Row="1"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Row="1"
+                       Margin="60,44,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+            <!--Fin del block para un cuadro de texto-->
+
+            <!--Caja de Texto Recibio-->
+            <TextBlock Text="Recibio: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="2"/>
+            <TextBox Grid.Row="2"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Row="2"
+                       Margin="60,43,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+            <!--Caja de Texto Desplegable Equipo-->
+            <TextBlock Text="Equipo: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="4"/>
+            <StackPanel Margin="5" Grid.Row="4" VerticalAlignment="Center">
+                <ComboBox Height="30" Width="330">
+                    <ComboBoxItem Content="Laptop"/>
+                    <ComboBoxItem Content="Telefono"/>
+                </ComboBox>
+            </StackPanel>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Row="4"
+                       Margin="60,43,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+            <!--Caja de Texto Desplegable Marca-->
+            <TextBlock Text="Marca: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="5"/>
+            <StackPanel Margin="5" Grid.Row="5" VerticalAlignment="Center">
+                <ComboBox Height="30" Width="330">
+                    <ComboBoxItem Content="Samsung"/>
+                    <ComboBoxItem Content="Iphone"/>
+                </ComboBox>
+            </StackPanel>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Row="5"
+                       Margin="60,43,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+            <!--Caja de Texto Modelo-->
+            <TextBlock Text="Modelo: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="6"/>
+            <TextBox Grid.Row="6"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+
+            <!--Caja de Texto Serial-->
+            <TextBlock Text="Serial: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="7"/>
+            <TextBox Grid.Row="7"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+
+            <!--Caja de Texto Service Tag-->
+            <TextBlock Text="Service Tag: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="8"/>
+            <TextBox Grid.Row="8"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+
+            <!--Caja de Texto Contraseña-->
+            <TextBlock Text="Contraseña: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="9"/>
+            <TextBox Grid.Row="9"
+                     VerticalAlignment="Center"
+                     Width="330"
+                     Height="30"/>
+            <TextBlock Text="Obligatorio"
+                        FontSize="10"
+                        Grid.Row="9"
+                        Margin="60,43,394,0"
+                        VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+
+            <Button Content="Guardar" 
+                        Grid.Row="11"
+                        HorizontalAlignment="Left"
+                        Width="100" 
+                        Height="35" Margin="120,8,0,7"/>
+
+            <Button Content="Cancelar"
+                        Grid.Row="11"
+                        HorizontalAlignment="Left"
+                        Width="100" 
+                        Height="35" Margin="252,8,0,7"/>
+            
+            <StackPanel  Grid.Row="11"
+                Orientation="Horizontal" 
+                HorizontalAlignment="Center" 
+                Margin="5">
+            </StackPanel>
+
+            <!--Columna del lado izquierdo Fin-->
+
+            <!--Columna del lado Derecho Inicio-->
+            <!--Caja de Texto Contraseña-->
+            <TextBlock Text="Tecnico: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="1"
+                       Grid.Column="1"/>
+            <TextBox Grid.Row="1"
+                     Grid.Column="1"
+                     VerticalAlignment="Center"
+                     Margin="82,0,0,0"
+                     Width="330"
+                     Height="30"/>
+
+            <!--Caja de Texto Desplegable Estatus Orden-->
+            <TextBlock Text="Estatus Orden: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Column="1"
+                       Grid.Row="2"/>
+            <StackPanel Margin="82,0,0,0" Grid.Column="1" Grid.Row="2" VerticalAlignment="Center">
+                <ComboBox Height="30" Width="330">
+                    <ComboBoxItem Content="Samsung"/>
+                    <ComboBoxItem Content="Iphone"/>
+                </ComboBox>
+            </StackPanel>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Column="1"
+                       Grid.Row="2"
+                       Margin="60,43,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+            <!--Caja de Texto Desplegable Estatus Pago-->
+            <TextBlock Text="Estatus Pago: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Column="1"
+                       Grid.Row="3"/>   
+            <StackPanel Margin="82,0,0,0" Grid.Column="1" Grid.Row="3" VerticalAlignment="Center">
+                <ComboBox Height="30" Width="330">
+                    <ComboBoxItem Content="Samsung"/>
+                    <ComboBoxItem Content="Iphone"/>
+                </ComboBox>
+            </StackPanel>
+            <TextBlock Text="Obligatorio"
+                       FontSize="10"
+                       Grid.Column="1"
+                       Grid.Row="2"
+                       Margin="60,43,394,0"
+                       VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+
+            <!--Caja de Texto Costo-->
+            <TextBlock Text="Costo: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="4"
+                       Grid.Column="1"/>
+            <TextBox Grid.Row="4"
+                     Grid.Column="1"
+                     VerticalAlignment="Center"
+                     Margin="82,0,0,0"
+                     Width="330"
+                     Height="30"/>
+
+            <!--Caja de Texto Costo-->
+            <TextBlock Text="Abono: " 
+                       FontSize="14"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left"
+                       Grid.Row="5"
+           Grid.Column="1"/>
+            <TextBox Grid.Row="5"
+                     Grid.Column="1"
+                     VerticalAlignment="Center"
+                     Margin="82,0,0,0"
+                     Width="330"
+                     Height="30"/>
+
+            <TextBlock 
+                Grid.Column="1"
+                Grid.Row="6"
+                VerticalAlignment="Bottom"
+                Text="Problema Reportado: *Obligatorio"/>
+            <TextBox 
+                Grid.Column="1"
+                Grid.Row="7"
+                Height="60"/>
+
+            <TextBlock 
+                Grid.Column="1"
+                Grid.Row="8"
+                VerticalAlignment="Bottom"
+                Text="Observaciones / Accesorios: *Obligatorio"/>
+            <TextBox 
+                Grid.Column="1"
+                Grid.Row="9"
+                Height="60"/>       
+
+
+        </Grid>
+
+
+    </Grid>
+</Window>
